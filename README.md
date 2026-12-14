@@ -1,6 +1,14 @@
 # 💫 About Me:
-Aspiring Data Analyst | Python & SQL | ECE Undergraduate<br>I am a B.Tech  undergraduate with a strong technical foundation in Python, SQL, Data Analytics, and basic Machine Learning. I possess a structured approach to problem-solving and a keen interest in leveraging data and technology to support informed decision-making.
-
+Data Analyst and AI/ML enthusiast who turns raw data into decisions, and now builds with Generative AI.
+I recently completed my B.Tech in Electronics & Communication Engineering (CGPA 8.90). I use Python, SQL, Pandas, Power BI and Tableau to clean data, build dashboards, and train predictive models.
+What I’ve built
+• Smart Delivery Analytics & Churn Prediction Platform: MySQL database across 6 datasets (10,000+ records), 50+ SQL queries, a 4-page Power BI dashboard, and churn models (Logistic Regression, Decision Tree, Random Forest) deployed as a Streamlit app
+• Mobile Sales Analytics Dashboard: Power BI, DAX and Power Query on 3,835 transactions
+• Multi-Agent AI Research System (in progress): LangChain, Tavily and BeautifulSoup with Search, Reader, Writer and Critic components
+• AI Calling Agent (in progress): FastAPI, PostgreSQL, OpenAI API and LiveKit
+Experience: Data Analyst Intern at NullClass, building dashboards, validating data, and writing documentation.
+Core skills: Python • SQL • Pandas • NumPy • Scikit-learn • Power BI • Tableau • Excel • MySQL • Machine Learning • LLMs • RAG • LangChain • Prompt Engineering • FastAPI • Streamlit
+Open to: Data Analyst, AI/ML, Generative AI and Decision Science roles in [your preferred locations]. Email: poojashanmukhipinjala@gmail.com
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Pooja Shanmukhi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pooja-shanmukhi-pinjala) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/poojashanmukhi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:poojashanmukhipinjala@gmail.com) 
